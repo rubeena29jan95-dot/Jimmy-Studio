@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Jimmy Studio — Image Enhancer & Quality Booster",
+  "description": "An AI-powered web application to upload and enhance images. Features one-click presets like portrait enhancement and upscaling, manual adjustments, background tools, and batch processing, all powered by Google's Gemini models.",
+  "requestFramePermissions": []
+}
